@@ -7,7 +7,7 @@ antialiased vector graphics and TrueType text on the MCU.
 
 ```hocon
 dependencies {
-  imui { git = "github.com/sysl-lang/imui", version = "0.3.1" }
+  imui { git = "github.com/sysl-lang/imui", version = "0.3.2" }
 }
 ```
 

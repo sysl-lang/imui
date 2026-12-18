@@ -6,20 +6,20 @@
 // This is the block a consumer writes to reach it:
 //
 //     dependencies {
-//       imui { git = "github.com/sysl-lang/imui", version = "0.3.1" }
+//       imui { git = "github.com/sysl-lang/imui", version = "0.3.2" }
 //     }
 //
 // The coordinate is identity rather than a URL, so it carries no `https://`, and the version is the
-// tag `v0.3.1` on this repository.
+// tag `v0.3.2` on this repository.
 
 package {
   name    = "imui"
-  version = "0.3.1"
+  version = "0.3.2"
 
   // The oldest compiler this builds with.
-  sysl = "0.8.0"
+  sysl = "0.21.0"
 }
 features { plutovg = [plutovg] }
 dependencies {
-  plutovg { git = "github.com/sysl-lang/plutovg", version = "0.2.6", optional = true }
+  plutovg { git = "github.com/sysl-lang/plutovg", version = "0.2.9", optional = true }
 }
